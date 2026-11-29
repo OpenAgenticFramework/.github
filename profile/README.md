@@ -9,18 +9,6 @@
 
 <p><strong>Build, run and ship AI agents and workflows anywhere, with any model, and own what you build.</strong></p>
 
-<p>
-  <a href="https://openagenticframework.github.io/OpenAgenticFramework/">Documentation</a>
-  &nbsp;·&nbsp;
-  <a href="https://openagenticframework.github.io/OpenAgenticFramework/getting-started.html">Getting started</a>
-  &nbsp;·&nbsp;
-  <a href="https://openagenticframework.github.io/OpenAgenticFramework/how-it-works.html">How it works</a>
-  &nbsp;·&nbsp;
-  <a href="https://openagenticframework.github.io/OpenAgenticFramework/architecture/">Architecture</a>
-  &nbsp;·&nbsp;
-  <a href="https://openagenticframework.com/">Website</a>
-</p>
-
 </div>
 
 ---
@@ -72,21 +60,6 @@ OpenAgenticFramework is fully Open Source. It is built for you, hosted by you an
 
 Agents never see your passwords: a broker adds them to outbound calls, so credentials never enter
 the agent's container, and every job runs in its own sealed space that is thrown away afterwards.
-
-## Where it stands
-
-**Release 0.1.0 is the foundation**, tested end to end in CI from a clean machine: `docker compose
-up`, browser setup, accounts and workspaces, the password vault, AI providers, the audit log and
-the API.
-
-**The agents themselves are being built now.** The run engine, the assistant that builds an agent
-from your description, workflows, and the outside doors (webhooks, MCP and the SDKs) land in the
-phases after this one. The [roadmap](https://openagenticframework.github.io/OpenAgenticFramework/overview/roadmap.html) says what arrives when.
-
-## How it fits together
-
-Thirteen repositories, each with its own published documentation.
-[**See the components**](https://github.com/OpenAgenticFramework/.github/blob/main/COMPONENTS.md).
 
 ## Getting started
 
