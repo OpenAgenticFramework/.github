@@ -25,16 +25,18 @@
 
 ---
 
-An agent is only useful in production if someone can see what it did, stop it, and be sure it
-could not reach what it was not meant to reach. OpenAgenticFramework is built around that
-requirement rather than around a demo: every agent run and every workflow step executes in its own
-sealed container, credentials are added to outbound calls by a broker and never enter that
-container, and each tenant's data is walled off in the database rather than by convention.
+OpenAgenticFramework runs AI agents and workflows on your own servers.
 
-It is **self-hosted first**. One machine with Docker Compose is a complete install; the same
-release runs on Kubernetes, and execution can be pushed out to your own machines, next to your own
-data, through a remote runner. A finished agent can be packaged as a signed bundle and run
-standalone, with no connection back to where it was built. Everything here is **Apache-2.0**.
+Build an agent in the browser, give it tools and credentials, and start it from a webhook, a
+schedule, or by hand. Every run gets its own container, destroyed when the run ends. Credentials
+live in a vault — a broker adds them to outbound calls, so they never reach the agent's container.
+You can follow a run step by step, see every call it made, and stop it.
+
+Install it on one machine with `docker compose up`. Each team or customer gets a workspace of its
+own, with its own data.
+
+Apache-2.0. Kubernetes, execution on your own machines, and exporting an agent as a signed
+standalone file are on the [roadmap](https://openagenticframework.github.io/OpenAgenticFramework/overview/roadmap.html).
 
 ## How it fits together
 
