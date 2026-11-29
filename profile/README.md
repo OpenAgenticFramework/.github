@@ -61,10 +61,7 @@ OpenAgenticFramework is fully Open Source. It is built for you, hosted by you an
 Agents never see your passwords: a broker adds them to outbound calls, so credentials never enter
 the agent's container, and every job runs in its own sealed space that is thrown away afterwards.
 
-## Getting started
-
-To get started, visit **[the documentation](https://openagenticframework.github.io/OpenAgenticFramework/)**, or go straight to
-[installing it on one machine](https://openagenticframework.github.io/OpenAgenticFramework/getting-started.html).
+## Contributing
 
 This is a community project and everyone is welcome. Check out our contributing pages:
 
@@ -72,14 +69,8 @@ This is a community project and everyone is welcome. Check out our contributing 
 - [Set up a development environment](https://openagenticframework.github.io/OpenAgenticFramework/development.html)
 - [Report a bug](https://github.com/OpenAgenticFramework/.github/blob/main/CONTRIBUTING.md#reporting-bugs)
 - [Suggest an enhancement](https://github.com/OpenAgenticFramework/.github/blob/main/CONTRIBUTING.md#suggesting-enhancements)
+- [Contributor licence agreement](https://github.com/OpenAgenticFramework/.github/blob/main/CONTRIBUTING.md#contributor-license-agreement)
 - [Code of conduct](https://github.com/OpenAgenticFramework/.github/blob/main/CODE_OF_CONDUCT.md)
-
-Pull requests need a signed contributor licence agreement; a bot will walk you through it on your
-first one.
 
 **Please do not report a security problem in an issue.** [SECURITY.md](https://github.com/OpenAgenticFramework/.github/blob/main/SECURITY.md) has the
 private reporting route.
-
-<div align="center">
-<sub>Apache-2.0 · Copyright 2026 AInvirion - Xpertians</sub>
-</div>
