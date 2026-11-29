@@ -25,27 +25,35 @@
 
 ---
 
-OpenAgenticFramework is a free, open-source platform for putting AI agents to work. You describe a
-job in plain words — *"every morning, check new sales leads and send me the five best"* — and an
-agent does it, asking you before anything important.
+You describe a job in plain words — *"every morning, check new sales leads and send me the five
+best"* — and OpenAgenticFramework builds the agent. You test it, watch it run step by step, and
+change what you do not like. Then you deploy it to your own runners.
+
+That is the same thing the commercial agent platforms sell. Same infrastructure, same design, same
+experience. The difference is that this one is free, open to read and change, and **you decide
+where it runs and what it may do.**
+
+**You run it.** Your servers, your data centre, or any cloud you pick. Your data and your
+customers' data never pass through someone else's machines.
+
+**You set the rules.** Who may build, who may run, what each agent may reach, and which steps wait
+for a person to say yes. Every action goes to an audit log you keep. Agents never see your
+passwords — a broker adds them to outbound calls, so they never enter the agent's container.
+
+**You meet your own obligations.** Data residency, retention, approvals, your own tooling in the
+loop. Not whatever a vendor's compliance page happens to allow this quarter.
+
+**You own what you build.** Apache-2.0, across every repository. Use it, change it, run it, resell
+it to your own customers. No fee per run, no cap on agents, runs or customers, and no clause that
+reaches back to us.
 
 ### Built together. Deploy unlocked. Expand unlimited.
 
-- **Built together** — open source, shaped in the open by the people who use it.
-- **Deploy unlocked** — run it on any machine, any cloud, with any AI model, and move whenever you
-  want.
-- **Expand unlimited** — no caps on agents, runs or customers. The only limit is the machines you
-  give it.
-
-Most agent tools tie you to one company's cloud, one model and one bill, decide where your agents
-may run and what they may reach, and keep what you build inside the tool. This is the one you
-install yourself, point at whichever model you like, and take with you.
-
 ## Where it stands
 
-**Release 0.1.0 is the foundation**, and it is tested end to end in CI from a clean machine:
-`docker compose up`, browser setup, accounts and workspaces, the password vault, AI providers, the
-audit log and the API.
+**Release 0.1.0 is the foundation**, tested end to end in CI from a clean machine: `docker compose
+up`, browser setup, accounts and workspaces, the password vault, AI providers, the audit log and
+the API.
 
 **The agents themselves are being built now.** The run engine, the assistant that builds an agent
 from your description, workflows, and the outside doors — webhooks, MCP and the SDKs — land in the
