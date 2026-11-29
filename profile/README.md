@@ -7,7 +7,7 @@
 
 <h1>OpenAgenticFramework</h1>
 
-<p><strong>An open platform for building, running and governing AI agents and the workflows around them.</strong></p>
+<p><strong>Build, run and ship AI agents and workflows anywhere, with any model, and own what you build.</strong></p>
 
 <p>
   <a href="https://openagenticframework.github.io/OpenAgenticFramework/">Documentation</a>
@@ -25,18 +25,31 @@
 
 ---
 
-OpenAgenticFramework runs AI agents and workflows on your own servers.
+OpenAgenticFramework is a free, open-source platform for putting AI agents to work. You describe a
+job in plain words — *"every morning, check new sales leads and send me the five best"* — and an
+agent does it, asking you before anything important.
 
-Build an agent in the browser, give it tools and credentials, and start it from a webhook, a
-schedule, or by hand. Every run gets its own container, destroyed when the run ends. Credentials
-live in a vault — a broker adds them to outbound calls, so they never reach the agent's container.
-You can follow a run step by step, see every call it made, and stop it.
+### Built together. Deploy unlocked. Expand unlimited.
 
-Install it on one machine with `docker compose up`. Each team or customer gets a workspace of its
-own, with its own data.
+- **Built together** — open source, shaped in the open by the people who use it.
+- **Deploy unlocked** — run it on any machine, any cloud, with any AI model, and move whenever you
+  want.
+- **Expand unlimited** — no caps on agents, runs or customers. The only limit is the machines you
+  give it.
 
-Apache-2.0. Kubernetes, execution on your own machines, and exporting an agent as a signed
-standalone file are on the [roadmap](https://openagenticframework.github.io/OpenAgenticFramework/overview/roadmap.html).
+Most agent tools tie you to one company's cloud, one model and one bill, decide where your agents
+may run and what they may reach, and keep what you build inside the tool. This is the one you
+install yourself, point at whichever model you like, and take with you.
+
+## Where it stands
+
+**Release 0.1.0 is the foundation**, and it is tested end to end in CI from a clean machine:
+`docker compose up`, browser setup, accounts and workspaces, the password vault, AI providers, the
+audit log and the API.
+
+**The agents themselves are being built now.** The run engine, the assistant that builds an agent
+from your description, workflows, and the outside doors — webhooks, MCP and the SDKs — land in the
+phases after this one. The [roadmap](https://openagenticframework.github.io/OpenAgenticFramework/overview/roadmap.html) says what arrives when.
 
 ## How it fits together
 
