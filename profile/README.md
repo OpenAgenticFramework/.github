@@ -38,20 +38,8 @@ standalone, with no connection back to where it was built. Everything here is **
 
 ## How it fits together
 
-| Component | What it does |
-|---|---|
-| [**oaf-api**](https://openagenticframework.github.io/oaf-api/) | the control plane: tenancy, authentication, the vault and storage |
-| [**oaf-orchestrator**](https://openagenticframework.github.io/oaf-orchestrator/) | runs, retries, waiting, approvals and the workflow interpreter |
-| [**oaf-runner**](https://openagenticframework.github.io/oaf-runner/) · [**oaf-remote-runner**](https://openagenticframework.github.io/oaf-remote-runner/) | box backends, the egress proxy, and execution on machines you own |
-| [**oaf-engines**](https://openagenticframework.github.io/oaf-engines/) · [**oaf-box**](https://openagenticframework.github.io/oaf-box/) | the agent engines, and what runs inside a sealed box |
-| [**oaf-triggers**](https://openagenticframework.github.io/oaf-triggers/) | webhooks, schedules, watchers and inbound email |
-| [**oaf-ui**](https://openagenticframework.github.io/oaf-ui/) | the canvas, the run view and the design system |
-| [**oaf-kernel**](https://openagenticframework.github.io/oaf-kernel/) | the shared contracts every component is built against |
-| [**oaf-sdk-python**](https://openagenticframework.github.io/oaf-sdk-python/) · [**oaf-sdk-typescript**](https://openagenticframework.github.io/oaf-sdk-typescript/) | client libraries for the public API |
-
-A fuller description of each piece, and which release it lands in, is in
-[Components](https://openagenticframework.github.io/OpenAgenticFramework/components.html). What is built and what is still being
-built is tracked on the [roadmap](https://openagenticframework.github.io/OpenAgenticFramework/overview/roadmap.html).
+Thirteen repositories, each with its own published documentation.
+[**See the components**](https://github.com/OpenAgenticFramework/.github/blob/main/COMPONENTS.md).
 
 ## Contributing and security
 
