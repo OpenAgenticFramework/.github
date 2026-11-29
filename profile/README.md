@@ -1,18 +1,3 @@
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OpenAgenticFramework/.github/main/brand/oaf-mark-dark.svg">
-  <img src="https://raw.githubusercontent.com/OpenAgenticFramework/.github/main/brand/oaf-mark.svg" alt="" width="84">
-</picture>
-
-<h1>OpenAgenticFramework</h1>
-
-<p><strong>Build, run and ship AI agents and workflows anywhere, with any model, and own what you build.</strong></p>
-
-</div>
-
----
-
 OpenAgenticFramework is a fully Open Source platform for designing, testing and running agentic
 solutions: agents and the workflows around them. It gives you the same infrastructure the industry
 leaders sell, and it lets you use, serve and sell what you build on it. Build on OAF cloud
