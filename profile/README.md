@@ -25,29 +25,27 @@
 
 ---
 
-You describe a job in plain words — *"every morning, check new sales leads and send me the five
-best"* — and OpenAgenticFramework builds the agent. You test it, watch it run step by step, and
-change what you do not like. Then you deploy it to your own runners.
+OpenAgenticFramework is a fully open-source platform for designing, testing and running agentic
+solutions — agents and the workflows around them. It gives you the same infrastructure the industry
+leaders sell, and it lets you **use, serve and sell** what you build on it.
 
-That is the same thing the commercial agent platforms sell. Same infrastructure, same design, same
-experience. The difference is that this one is free, open to read and change, and **you decide
-where it runs and what it may do.**
+Build on OAF cloud services, then deploy to your own remote runners. Run it in the cloud, fully
+on-premises, or both. You describe a job in plain words — *"every morning, check new sales leads and
+send me the five best"* — and the platform builds the agent; you test it, watch it run step by
+step, and change what you do not like.
 
-**You run it.** Your servers, your data centre, or any cloud you pick. Your data and your
-customers' data never pass through someone else's machines.
+**Apache-2.0, all of it.** No open core, no paid tier holding the features you need, no cap on
+agents, runs or customers, and no licence clause that reaches back to us. Compare that before you
+choose: the best-known alternative is distributed under a Sustainable Use Licence, which is
+source-available rather than open source, and several others keep their enterprise features under a
+separate commercial licence.
 
-**You set the rules.** Who may build, who may run, what each agent may reach, and which steps wait
-for a person to say yes. Every action goes to an audit log you keep. Agents never see your
-passwords — a broker adds them to outbound calls, so they never enter the agent's container.
+**You stay in control** of where it runs, what each agent may reach, which steps wait for a
+person's approval, and where your data lives. Agents never see your passwords: a broker adds them
+to outbound calls, so credentials never enter the agent's container. Every action goes to an audit
+log you keep.
 
-**You meet your own obligations.** Data residency, retention, approvals, your own tooling in the
-loop. Not whatever a vendor's compliance page happens to allow this quarter.
-
-**You own what you build.** Apache-2.0, across every repository. Use it, change it, run it, resell
-it to your own customers. No fee per run, no cap on agents, runs or customers, and no clause that
-reaches back to us.
-
-### Built together. Deploy unlocked. Expand unlimited.
+**This is a community project, and everyone is welcome** — see the contributing links below.
 
 ## Where it stands
 
