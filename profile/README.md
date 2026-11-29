@@ -41,14 +41,23 @@ standalone, with no connection back to where it was built. Everything here is **
 Thirteen repositories, each with its own published documentation.
 [**See the components**](https://github.com/OpenAgenticFramework/.github/blob/main/COMPONENTS.md).
 
-## Contributing and security
+## Getting started
 
-Read [CONTRIBUTING.md](https://github.com/OpenAgenticFramework/.github/blob/main/CONTRIBUTING.md)
-first; it applies across every repository in this organisation, and pull requests need a signed
-contributor licence agreement, which a bot will walk you through on your first one.
+To get started, visit **[the documentation](https://openagenticframework.github.io/OpenAgenticFramework/)** — or go straight to
+[installing it on one machine](https://openagenticframework.github.io/OpenAgenticFramework/getting-started.html).
 
-**Please do not report a security problem in an issue.**
-[SECURITY.md](https://github.com/OpenAgenticFramework/.github/blob/main/SECURITY.md) has the
+Check out our contributing pages:
+
+- [Contribute code](https://github.com/OpenAgenticFramework/.github/blob/main/CONTRIBUTING.md#code-contributions)
+- [Set up a development environment](https://openagenticframework.github.io/OpenAgenticFramework/development.html)
+- [Report a bug](https://github.com/OpenAgenticFramework/.github/blob/main/CONTRIBUTING.md#reporting-bugs)
+- [Suggest an enhancement](https://github.com/OpenAgenticFramework/.github/blob/main/CONTRIBUTING.md#suggesting-enhancements)
+- [Code of conduct](https://github.com/OpenAgenticFramework/.github/blob/main/CODE_OF_CONDUCT.md)
+
+Pull requests need a signed contributor licence agreement; a bot will walk you through it on your
+first one.
+
+**Please do not report a security problem in an issue.** [SECURITY.md](https://github.com/OpenAgenticFramework/.github/blob/main/SECURITY.md) has the
 private reporting route.
 
 <div align="center">
