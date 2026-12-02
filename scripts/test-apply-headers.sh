@@ -126,7 +126,23 @@ set +e; out="$(cd "$WORK/dash" && "$SCRIPT" -repo)"; rc=$?; set -e
 [ "$rc" -eq 0 ] && grep -q 'SPDX-License-Identifier' "$WORK/dash/-repo/tools/plain.py" \
   && ok "write mode on a root named -repo" || bad "write on -repo: rc=$rc $out"
 
-# 7. Control: an ordinary file without a header still gets one, under its shebang.
+# 7. The repository root is `/` (a git directory elsewhere, its work tree at /): files are inside.
+# A plain directory, not a repository of its own: git will not add a path inside a nested one.
+mkdir -p "$WORK/slash/tree/tools"
+printf 'print("untagged")\n' > "$WORK/slash/tree/tools/plain.py"
+rel="${WORK#/}/slash/tree/tools/plain.py"
+export GIT_DIR="$WORK/slash/root.git" GIT_WORK_TREE=/
+git init -q "$GIT_DIR" && git add -- "/$rel"
+# Both spellings: `/.` resolves to `/` too, and every path then begins with one slash, not two.
+for root in / /.; do
+  set +e; out="$("$SCRIPT" --check "$root")"; rc=$?; set -e
+  [ "$rc" -eq 1 ] && printf '%s\n' "$out" | grep -qx "missing header: $rel" \
+    && printf '%s\n' "$out" | grep -q 'skipped 0 symlinks and 0 outside the repository$' \
+    && ok "a repository rooted at $root sees its files as inside" || bad "root $root: rc=$rc $out"
+done
+unset GIT_DIR GIT_WORK_TREE
+
+# 8. Control: an ordinary file without a header still gets one, under its shebang.
 new_repo plain
 printf '#!/usr/bin/env python3\nprint("untagged")\n' > "$REPO/tools/plain.py"
 commit_all

@@ -44,6 +44,8 @@ case "$ROOT" in -*) ROOT="./$ROOT" ;; esac
 git -C "$ROOT" rev-parse --git-dir >/dev/null 2>&1 || { echo "not a git repo: $ROOT" >&2; exit 2; }
 
 REAL_ROOT="$(cd -P -- "$ROOT" >/dev/null && pwd)"
+# What every path inside the repository starts with. One slash, also when the root is `/`.
+ROOT_PREFIX="${REAL_ROOT%/}/"
 
 LIST="$(mktemp)"
 trap 'rm -f "$LIST"' EXIT
@@ -96,7 +98,7 @@ while IFS= read -r f; do
   d="$(resolved_dir "$p")"
   [ -n "$d" ] || continue
   case "$d/" in
-    "$REAL_ROOT"/*) ;;
+    "$ROOT_PREFIX"*) ;;
     *) echo "skipped, resolves outside the repository: $f"; outside=$((outside + 1)); continue ;;
   esac
   [ -f "$p" ] || continue
