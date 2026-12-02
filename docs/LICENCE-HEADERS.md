@@ -108,3 +108,11 @@ year only if a file is substantially rewritten in a later year, as a range:
 lack it, skipping the exclusions above. It is idempotent: a file that already
 carries the tag is left alone, so it is safe to re-run and safe in CI as a
 check with `--check`.
+
+It never writes outside the repository it is given. A tracked symlink is skipped
+rather than written through, and so is a path whose directory resolves outside
+the repository. Each one is named in the output and counted in the summary line
+in both modes, so a repository that starts tracking a symlink shows up rather
+than being quietly excluded. A symlink does not make `--check` fail; a missing
+header still does. `scripts/test-apply-headers.sh` tests this; run it by hand
+after changing the script.
