@@ -10,8 +10,17 @@
 # --check exits 1 when anything is missing, so it works as a CI gate.
 #
 # Idempotent: a file that already carries SPDX-License-Identifier is skipped,
-# so re-running is safe. See docs/LICENCE-HEADERS.md for the convention and for
-# why the exclusions below are what they are.
+# so re-running is safe.
+#
+# Never writes outside <repo-dir>. A tracked symlink is skipped, and so is a path
+# whose directory resolves outside the repository (a directory swapped for a
+# link in the working tree): writing through either would edit a file elsewhere
+# on disk, invisibly to this repository's `git status`. Both modes name each one
+# and count them in the summary, so a repository that starts tracking a link is
+# visible rather than quietly excluded. scripts/test-apply-headers.sh tests it.
+#
+# See docs/LICENCE-HEADERS.md for the convention and for why the exclusions
+# below are what they are.
 #
 # Portable to bash 3.2, which is what macOS ships. `mapfile` is bash 4+ and is
 # deliberately not used here: on 3.2 it fails with "command not found" and, in a
@@ -19,6 +28,9 @@
 # because it never looked.
 
 set -euo pipefail
+# An exported CDPATH makes `cd` print the directory it chose, which would corrupt
+# every resolved path below and make the outside-the-repository check misfire.
+unset CDPATH
 
 COPYRIGHT="SPDX-FileCopyrightText: 2026 AInvirion - Xpertians"
 LICENCE="SPDX-License-Identifier: Apache-2.0"
@@ -26,8 +38,12 @@ LICENCE="SPDX-License-Identifier: Apache-2.0"
 CHECK=0
 if [ "${1:-}" = "--check" ]; then CHECK=1; shift; fi
 ROOT="${1:-.}"
+# A root starting with "-" would make every "$ROOT/$f" look like an option to head and grep.
+case "$ROOT" in -*) ROOT="./$ROOT" ;; esac
 [ -d "$ROOT" ] || { echo "not a directory: $ROOT" >&2; exit 2; }
 git -C "$ROOT" rev-parse --git-dir >/dev/null 2>&1 || { echo "not a git repo: $ROOT" >&2; exit 2; }
+
+REAL_ROOT="$(cd -P -- "$ROOT" >/dev/null && pwd)"
 
 LIST="$(mktemp)"
 trap 'rm -f "$LIST"' EXIT
@@ -50,7 +66,13 @@ if [ "${total:-0}" -eq 0 ]; then
   exit 2
 fi
 
-missing=0; wrote=0; skipped=0
+missing=0; wrote=0; skipped=0; links=0; outside=0
+
+# Where the path's own directory resolves, links followed; empty if it does not
+# exist (a file deleted from the working tree, a sparse checkout).
+resolved_dir() {
+  (cd -P -- "$(dirname -- "$1")" >/dev/null 2>&1 && pwd) || true
+}
 
 prefix_for() {
   case "$1" in
@@ -66,6 +88,17 @@ prefix_for() {
 while IFS= read -r f; do
   [ -n "$f" ] || continue
   p="$ROOT/$f"
+  # Before `-f`, which is true for a link to a regular file: never read or write
+  # through a link, wherever it points.
+  if [ -L "$p" ]; then
+    echo "skipped symlink: $f"; links=$((links + 1)); continue
+  fi
+  d="$(resolved_dir "$p")"
+  [ -n "$d" ] || continue
+  case "$d/" in
+    "$REAL_ROOT"/*) ;;
+    *) echo "skipped, resolves outside the repository: $f"; outside=$((outside + 1)); continue ;;
+  esac
   [ -f "$p" ] || continue
 
   # Already carries the tag? leave it entirely alone.
@@ -117,8 +150,8 @@ $LICENCE
 done < "$LIST"
 
 if [ "$CHECK" -eq 1 ]; then
-  echo "checked $total tracked files: $missing missing, $skipped already tagged or not applicable"
+  echo "checked $total tracked files: $missing missing, $skipped already tagged or not applicable, skipped $links symlinks and $outside outside the repository"
   [ "$missing" -eq 0 ] || exit 1
 else
-  echo "checked $total tracked files: wrote $wrote, left $skipped alone"
+  echo "checked $total tracked files: wrote $wrote, left $skipped alone, skipped $links symlinks and $outside outside the repository"
 fi
