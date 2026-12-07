@@ -1,5 +1,7 @@
-OpenAgenticFramework is a self-hosted platform for designing, testing and running AI agents
-and workflows. Run it on your own infrastructure, in the cloud or on premises.
+OpenAgenticFramework is a fully Open Source platform for designing, testing and running agentic
+solutions: agents and the workflows around them. It gives you the same infrastructure the industry
+leaders sell, and it lets you use, serve and sell what you build on it. Build on OAF cloud
+services and deploy to your own remote runners. Run it in the cloud, fully on premises, or both.
 
 ## Our mission
 
@@ -13,25 +15,36 @@ and workflows. Run it on your own infrastructure, in the cloud or on premises.
 
 ## The problem we solve
 
-AI agents can read email, gather information, write reports and update systems. Running those
-workflows in practice means deciding where they run, what data they can access, and when a
-person needs to approve an action. OpenAgenticFramework gives operators control over those
-choices and keeps the run history in their installation.
+AI agents can now do real work: read your email, research leads, write reports, update your
+systems. But putting them to work for real is hard:
+
+- **You get locked in.** Most agent tools tie you to one company's cloud, one AI model and one
+  bill. Moving later means starting over.
+- **You get boxed in.** Hosted tools decide where your agents run, how long a job may take, what it
+  may reach and what it costs. Your data passes through someone else's servers.
+- **You cannot take it with you.** What you build lives inside the tool. You cannot turn it into a
+  product of your own.
+- **It is not safe enough to trust.** An agent with your passwords and full access to your systems
+  is one bad instruction away from a mess.
 
 ## Yours to own
 
-OpenAgenticFramework is built for you, hosted by you and run by you.
+OpenAgenticFramework is fully Open Source. It is built for you, hosted by you and run by you.
 
-- **Control capacity.** Choose the machines you run on and scale the installation to your workload.
-- **Governance.** Manage who can build and run workflows, which connections they can use, and
-  which steps require approval. Review run history and audit records in your installation.
-- **Transparent.** Inspect run events and see which steps executed.
-- **Customisable.** Add tools and configure supported agent engines. It is your copy.
-- **Yours to sell.** Use what you build in your own services under the project's Apache-2.0 license.
+- **No limits set by a vendor.** No cap on how many agents you build or how many times they run, no
+  fee per run, no time limit on a job. The only limits are the machines you choose to give it.
+- **Full governance.** Who may build, who may run, what each agent may reach, which steps need a
+  person's OK: you set every rule, and every action is written to an audit log you keep.
+- **Transparent.** You can read every line of code and see every step an agent took, and why.
+- **Customisable.** Add your own tools, plug in a different agent engine, change the screens. It is
+  your copy.
+- **Yours to sell.** Package what you built as a stand-alone app and run it on the hosting you
+  choose, or sell it to your own customers, each in a separate workspace with their data walled off.
+- **Apache-2.0, all of it.** No open core, no paid tier holding the features you need, and no
+  licence clause that reaches back to us.
 
-The credential broker mediates supported outbound calls, and agent runs execute in isolated
-containers. See the [platform documentation](https://openagenticframework.github.io/OpenAgenticFramework/)
-for the install guide and component details.
+Agents never see your passwords: a broker adds them to outbound calls, so credentials never enter
+the agent's container, and every job runs in its own sealed space that is thrown away afterwards.
 
 ## Contributing
 
