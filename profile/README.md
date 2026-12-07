@@ -46,6 +46,24 @@ OpenAgenticFramework is fully Open Source. It is built for you, hosted by you an
 Agents never see your passwords: a broker adds them to outbound calls, so credentials never enter
 the agent's container, and every job runs in its own sealed space that is thrown away afterwards.
 
+## Try it
+
+Install the whole platform on one Linux machine with Docker Compose:
+
+- **[Install guide](https://openagenticframework.github.io/OpenAgenticFramework/operations/install.html)**:
+  what the machine needs (64-bit x86 Linux, 4 GB of memory, 20 GB of disk, Docker 26 or later),
+  the commands, first sign-in, adding an AI provider, troubleshooting.
+- **[Latest release](https://github.com/OpenAgenticFramework/OpenAgenticFramework/releases/latest)**:
+  what changed and the known issues.
+- **[Report a problem](https://github.com/OpenAgenticFramework/OpenAgenticFramework/issues/new?template=bug_report.md)**:
+  on the main repository, even if you are not sure which component is at fault.
+- **[What works today, and what does not](https://github.com/OpenAgenticFramework/.github/blob/main/SUPPORT.md#what-this-does-not-do-yet)**.
+
+Start at the [main repository](https://github.com/OpenAgenticFramework/OpenAgenticFramework). The
+other repositories are its components, listed in
+[COMPONENTS.md](https://github.com/OpenAgenticFramework/.github/blob/main/COMPONENTS.md); you do not
+build them to install the platform.
+
 ## Contributing
 
 This is a community project and everyone is welcome. Check out our contributing pages:

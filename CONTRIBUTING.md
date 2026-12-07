@@ -27,14 +27,14 @@ By participating in this project, you agree to maintain a respectful and inclusi
 1. **Fork the repository** on GitHub
 2. **Clone your fork** locally:
    ```bash
-   git clone https://github.com/your-username/OpenAgenticFramework.git
+   git clone https://github.com/<your-username>/OpenAgenticFramework.git
    cd OpenAgenticFramework
    ```
 3. **Add upstream remote**:
    ```bash
-   git remote add upstream https://github.com/ainvirion/OpenAgenticFramework.git
+   git remote add upstream https://github.com/OpenAgenticFramework/OpenAgenticFramework.git
    ```
-4. **Install dependencies**: see the README once the first phase lands.
+4. **Install dependencies**: see the repository's own README and CONTRIBUTING.md.
 5. **Create a branch** for your work:
    ```bash
    git checkout -b feature/your-feature-name
@@ -45,7 +45,7 @@ By participating in this project, you agree to maintain a respectful and inclusi
 ### Reporting Bugs
 
 Before creating a bug report:
-- Check the [existing issues](https://github.com/ainvirion/OpenAgenticFramework/issues) to avoid duplicates
+- Check the [existing issues](https://github.com/OpenAgenticFramework/OpenAgenticFramework/issues) to avoid duplicates
 - Collect information about the bug (version, OS, error messages, etc.)
 
 When filing a bug report, include:
@@ -91,10 +91,10 @@ We welcome code contributions for:
 4. **Write tests** for new functionality
 
 5. **Run tests** to ensure nothing breaks:
-   (test commands land with phase 1)
+   (the repository's own CONTRIBUTING.md lists its test commands)
 
 6. **Run linter**:
-   (lint commands land with phase 1)
+   (the repository's own CONTRIBUTING.md lists its lint commands)
 
 7. **Commit your changes** following commit guidelines
 
@@ -118,7 +118,8 @@ We welcome code contributions for:
 ### Language-Specific Standards
 
 - Backend: Python, FastAPI. Frontend: React, TypeScript.
-- Detailed standards land with phase 0 (architecture).
+- Detailed standards are in each repository's CONTRIBUTING.md and in the
+  [architecture](https://openagenticframework.github.io/OpenAgenticFramework/architecture/).
 
 ### Testing
 

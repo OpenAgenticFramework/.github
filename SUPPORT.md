@@ -7,8 +7,8 @@ and what this software deliberately does not do.
 
 | You want to | Go to |
 |---|---|
-| Report a bug | An issue on the repository the bug is in |
-| Ask how something works | A discussion, or an issue labelled `question` |
+| Report a bug | An issue on the repository the bug is in. Installing or setting up, or not sure which component? [This repository's issues](https://github.com/OpenAgenticFramework/OpenAgenticFramework/issues/new?template=bug_report.md) |
+| Ask how something works | An issue labelled `question` |
 | Report a security problem | **Do not open an issue.** See [`SECURITY.md`](SECURITY.md) |
 | Propose a change | An issue first, then a pull request. See [`CONTRIBUTING.md`](CONTRIBUTING.md) |
 
@@ -29,8 +29,11 @@ Stated plainly, because finding out later is worse.
 - **Model traffic is not guaranteed to stay on your network.** Provider addresses are checked
   centrally, and a private address needs the installation operator to allow it.
 - **Air-gapped operation is not supported** and has not been tested.
-- **The SDKs are not built.** The Python and TypeScript repositories hold specifications only.
-- **There is no platform signing root yet**, so signed built-in packages fail verification.
+- **The SDKs and the sample app are not built.** Their repositories hold specifications only.
+- **The images are built for 64-bit x86 (amd64) only.** ARM machines, including Macs with Apple
+  silicon, cannot run them.
+- **Each release lists its known issues** in its notes on the
+  [Releases page](https://github.com/OpenAgenticFramework/OpenAgenticFramework/releases).
 - **The connector catalogue is small** compared with established automation platforms, and is not
   going to match them on count.
 
