@@ -48,10 +48,8 @@ lockup is composed rather than shipped: the mark beside `OAF` at weight 800,
 `letter-spacing: -0.03em`, with `Open Agentic Framework` under it at 13 px
 weight 500, both in `--oaf-font-sans`.
 
-## These files are in a private repository
+## Using these files elsewhere
 
-Every repository in the `OpenAgenticFramework` org is private, so these paths
-cannot be hot-linked from a public page, a GitHub org profile or an external
-site — an unauthenticated fetch of `raw.githubusercontent.com` will 404. For
-public use, copy the file into a public home; `oscarvalenzuelab/openagenticframework.com`
-is public and serves Pages.
+Copy the file into the repository of the page or site that uses it rather than hot-linking it
+from `raw.githubusercontent.com`: a hot link breaks whenever the file moves or the repository's
+visibility changes, and a copy is reviewed with the page that shows it.

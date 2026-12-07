@@ -1,45 +1,55 @@
 ---
-name: Bug Report
-about: Create a report to help us improve
+name: Bug report
+about: Something does not work as the documentation says
 title: '[BUG] '
 labels: 'bug'
 assignees: ''
 ---
 
-## Bug Description
+<!--
+Thank you for testing. Installing or setting up the platform? File it on the main repository,
+https://github.com/OpenAgenticFramework/OpenAgenticFramework/issues, if you are not sure which
+component is at fault: we move issues to the right repository.
 
-A clear and concise description of what the bug is.
+A security problem? Do not open an issue. See SECURITY.md for the private route.
 
-## Steps to Reproduce
+Before you paste logs, remove secrets. The setup link (`/setup#...`), the `oaf_maint` password
+printed by `bootstrap`, provider keys and access tokens must never appear in an issue.
+-->
 
-1. Go to '...'
-2. Click on '...'
-3. Scroll down to '...'
-4. See error
+## What happened
 
-## Expected Behavior
+A clear description of what went wrong, and the exact error message if there was one.
 
-A clear and concise description of what you expected to happen.
+## What you expected
 
-## Actual Behavior
+What you expected to happen instead, and the documentation page that told you so, if any.
 
-A clear and concise description of what actually happened.
+## Steps to reproduce
 
-## Screenshots
+1. First step
+2. Second step
+3. What you saw
 
-If applicable, add screenshots to help explain your problem.
+## Your setup
 
-## Environment
+- **Release tag** (`git describe --tags` in your clone, for example `v2026.12.3`), or `main` with its commit:
+- **Installed how** (the install guide's Docker Compose install, or something else):
+- **OS and CPU** (for example Ubuntu 24.04, x86_64):
+- **Docker and Compose** (`docker --version`, `docker compose version`):
+- **Settings you changed** (names and values from your `.env` or shell, secrets removed):
+- **Browser**, if it is a problem in the web UI:
+- **AI provider**, if it is a problem with agents or the assistant (OpenAI, Anthropic, Ollama, ...):
 
-- **OS**: [e.g., macOS 13.0, Windows 11, Ubuntu 22.04]
-- **Browser**: [e.g., Chrome 119, Firefox 120, Safari 17] (if applicable)
-- **Version**: [e.g., 1.2.3]
-- **Node Version**: [e.g., 18.17.0] (if applicable)
+## Logs
 
-## Additional Context
+The output of `docker compose ps -a`, and the log of the service or job that failed
+(`docker compose logs --no-log-prefix <service>`). Remove secrets first.
 
-Add any other context about the problem here.
+```text
 
-## Possible Solution
+```
 
-If you have suggestions on how to fix the bug, please describe them here.
+## Anything else
+
+Screenshots, workarounds you found, or what you think the cause is.
