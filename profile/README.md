@@ -1,12 +1,37 @@
-# OpenAgenticFramework
+OpenAgenticFramework is a self-hosted platform for designing, testing and running AI agents
+and workflows. Run it on your own infrastructure, in the cloud or on premises.
 
-OpenAgenticFramework is a self-hosted platform for building and running AI agents and workflows.
-The web console provides tools to configure providers, build workflows, manage workspaces, and
-inspect runs. The platform uses Docker Compose and PostgreSQL.
+## Our mission
 
-- [Platform documentation](https://openagenticframework.github.io/OpenAgenticFramework/)
-- [Install guide](https://openagenticframework.github.io/OpenAgenticFramework/operations/install.html)
-- [Component repositories](https://openagenticframework.github.io/OpenAgenticFramework/components.html)
+**Built together. Deploy unlocked. Expand unlimited.**
+
+- **Built together:** Open Source, shaped in the open by the people who use it.
+- **Deploy unlocked:** run it on any machine, any cloud, with any AI model, and move whenever you
+  want.
+- **Expand unlimited:** no caps on agents, runs or customers; grow as far as your own machines take
+  you.
+
+## The problem we solve
+
+AI agents can read email, gather information, write reports and update systems. Running those
+workflows in practice means deciding where they run, what data they can access, and when a
+person needs to approve an action. OpenAgenticFramework gives operators control over those
+choices and keeps the run history in their installation.
+
+## Yours to own
+
+OpenAgenticFramework is built for you, hosted by you and run by you.
+
+- **Control capacity.** Choose the machines you run on and scale the installation to your workload.
+- **Governance.** Manage who can build and run workflows, which connections they can use, and
+  which steps require approval. Review run history and audit records in your installation.
+- **Transparent.** Inspect run events and see which steps executed.
+- **Customisable.** Add tools and configure supported agent engines. It is your copy.
+- **Yours to sell.** Use what you build in your own services under the project's Apache-2.0 license.
+
+The credential broker mediates supported outbound calls, and agent runs execute in isolated
+containers. See the [platform documentation](https://openagenticframework.github.io/OpenAgenticFramework/)
+for the install guide and component details.
 
 ## Contributing
 
