@@ -51,9 +51,9 @@ the agent's container, and every job runs in its own sealed space that is thrown
 Install the whole platform on one Linux machine with Docker Compose. No account, SSH key or
 registry login is needed.
 
-- **[Getting started](https://github.com/OpenAgenticFramework/OpenAgenticFramework/blob/main/docs/getting-started.md)**: the quickstart, from an empty machine to a first
+- **[Getting started](https://openagenticframework.github.io/OpenAgenticFramework/getting-started)**: the quickstart, from an empty machine to a first
   agent.
-- **[Install guide](https://github.com/OpenAgenticFramework/OpenAgenticFramework/blob/main/docs/operations/install.md)**:
+- **[Install guide](https://openagenticframework.github.io/OpenAgenticFramework/operations/install)**:
   what the machine needs (64-bit x86 Linux, 4 GB of memory, 20 GB of disk, Docker 26 or later),
   the commands, first sign-in, adding an AI provider, troubleshooting.
 - **The platform images are not public yet.** Until they are, build them yourself from the public
@@ -74,7 +74,7 @@ build them to install the platform.
 This is a community project and everyone is welcome. Check out our contributing pages:
 
 - [Contribute code](https://github.com/OpenAgenticFramework/.github/blob/main/CONTRIBUTING.md#code-contributions)
-- [Set up a development environment](https://github.com/OpenAgenticFramework/OpenAgenticFramework/blob/main/docs/development.md)
+- [Set up a development environment](https://openagenticframework.github.io/OpenAgenticFramework/development)
 - [Report a bug](https://github.com/OpenAgenticFramework/.github/blob/main/CONTRIBUTING.md#reporting-bugs)
 - [Suggest an enhancement](https://github.com/OpenAgenticFramework/.github/blob/main/CONTRIBUTING.md#suggesting-enhancements)
 - [Contributor licence agreement](https://github.com/OpenAgenticFramework/.github/blob/main/CONTRIBUTING.md#contributor-license-agreement)
