@@ -48,12 +48,17 @@ the agent's container, and every job runs in its own sealed space that is thrown
 
 ## Try it
 
-Install the whole platform on one Linux machine with Docker Compose:
+Install the whole platform on one Linux machine with Docker Compose. No account, SSH key or
+registry login is needed.
 
-- **[Install guide](https://openagenticframework.github.io/OpenAgenticFramework/operations/install.html)**:
+- **[Getting started](https://github.com/OpenAgenticFramework/OpenAgenticFramework/blob/main/docs/getting-started.md)**: the quickstart, from an empty machine to a first
+  agent.
+- **[Install guide](https://github.com/OpenAgenticFramework/OpenAgenticFramework/blob/main/docs/operations/install.md)**:
   what the machine needs (64-bit x86 Linux, 4 GB of memory, 20 GB of disk, Docker 26 or later),
   the commands, first sign-in, adding an AI provider, troubleshooting.
-- **[Latest release](https://github.com/OpenAgenticFramework/OpenAgenticFramework/releases/latest)**:
+- **The platform images are not public yet.** Until they are, build them yourself from the public
+  repositories: the install guide's *Build everything from source* section does it with one script.
+- **[Releases](https://github.com/OpenAgenticFramework/OpenAgenticFramework/releases)**:
   what changed and the known issues.
 - **[Report a problem](https://github.com/OpenAgenticFramework/OpenAgenticFramework/issues/new?template=bug_report.md)**:
   on the main repository, even if you are not sure which component is at fault.
@@ -69,7 +74,7 @@ build them to install the platform.
 This is a community project and everyone is welcome. Check out our contributing pages:
 
 - [Contribute code](https://github.com/OpenAgenticFramework/.github/blob/main/CONTRIBUTING.md#code-contributions)
-- [Set up a development environment](https://openagenticframework.github.io/OpenAgenticFramework/development.html)
+- [Set up a development environment](https://github.com/OpenAgenticFramework/OpenAgenticFramework/blob/main/docs/development.md)
 - [Report a bug](https://github.com/OpenAgenticFramework/.github/blob/main/CONTRIBUTING.md#reporting-bugs)
 - [Suggest an enhancement](https://github.com/OpenAgenticFramework/.github/blob/main/CONTRIBUTING.md#suggesting-enhancements)
 - [Contributor licence agreement](https://github.com/OpenAgenticFramework/.github/blob/main/CONTRIBUTING.md#contributor-license-agreement)

@@ -1,7 +1,7 @@
 # The components
 
-OpenAgenticFramework is one platform split across thirteen repositories, each with its own
-published documentation. This page is the map. For a fuller description of each piece, and which
+OpenAgenticFramework is one platform split across several public repositories, each with its own
+published documentation. The pieces under *Planned* are not public yet. This page is the map. For a fuller description of each piece, and which
 release it lands in, see [Components](https://openagenticframework.github.io/OpenAgenticFramework/components.html); for what is built
 and what is still being built, see the [roadmap](https://openagenticframework.github.io/OpenAgenticFramework/overview/roadmap.html).
 
@@ -19,17 +19,17 @@ and what is still being built, see the [roadmap](https://openagenticframework.gi
 | Component | What it does |
 |---|---|
 | [**oaf-runner**](https://openagenticframework.github.io/oaf-runner/) | box backends (Docker, Kubernetes) and the egress proxy |
-| [**oaf-remote-runner**](https://openagenticframework.github.io/oaf-remote-runner/) | the runner you install to execute on machines you own |
 | [**oaf-engines**](https://openagenticframework.github.io/oaf-engines/) | the agent engines, from a minimal one to well-known coding agents |
 | [**oaf-box**](https://openagenticframework.github.io/oaf-box/) | what runs inside a sealed box: the box agent and step protocol |
 
-## Building on it
+## Planned, not public yet
 
-| Component | What it does |
+| Component | What it will do |
 |---|---|
-| [**oaf-sdk-python**](https://openagenticframework.github.io/oaf-sdk-python/) | Python client for the public REST API |
-| [**oaf-sdk-typescript**](https://openagenticframework.github.io/oaf-sdk-typescript/) | TypeScript client for the public REST API |
-| [**oaf-sample-app**](https://openagenticframework.github.io/oaf-sample-app/) | a worked example built on the TypeScript SDK |
+| **remote runner** | the runner you install to execute on machines you own |
+| **Python SDK** | Python client for the public REST API |
+| **TypeScript SDK** | TypeScript client for the public REST API |
+| **sample app** | a worked example built on the TypeScript SDK |
 
 ## Underneath
 
